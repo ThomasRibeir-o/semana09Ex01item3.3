@@ -10,26 +10,29 @@ package com.mycompany.semana09ex01item33.classes;
  */
 public class Music {
     private String tittle;
-    private Double duration;
     private String artist;
+    private Double duration;
+    private Double price;
 
-    public Music(String tittle, double duration, String artist) {
+    public Music(String tittle, String artist, Double duration, Double price) {
         this.tittle = tittle;
-        this.duration = duration;
         this.artist = artist;
+        this.duration = duration;
+        this.price = price;
     }
     
     public Music() {
         this.tittle = "";
-        this.duration = 0.0;
         this.artist = "";
+        this.duration = 0.0;
+        this.price = 0.0;
     }
 
     @Override
     public String toString() {
-        return "Music{" + "tittle=" + tittle + ", duration=" + duration + ", artist=" + artist + '}';
+        return "Music{" + "tittle=" + tittle + ", artist=" + artist + ", duration=" + duration + ", price=" + price + '}';
     }
-    
+
     public String getTittle() {
         return tittle;
     }
@@ -38,21 +41,30 @@ public class Music {
         this.tittle = tittle;
     }
 
-    public double getDuration() {
+    public String getArtist() {
+        return artist;
+    }
+
+    public void setArtist(String artist) {
+        this.artist = artist;
+    }
+
+    public Double getDuration() {
         return duration;
     }
 
-    public void setDuration(double duration) {
+    public void setDuration(Double duration) {
         this.duration = duration;
     }
-    
-    public String getArtist(){
-        return artist;
+
+    public Double getPrice() {
+        return price;
+    }
+
+    public void setPrice(Double price) {
+        this.price = price;
     }
     
-    public void setArtist(String artist){
-        this.artist = artist;
-    }
-    
+        
     
 }
